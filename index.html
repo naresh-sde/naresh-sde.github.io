@@ -103,6 +103,137 @@
             <div>
               <div class="card-top">
                 <div>
+                  <h3>Event Ingestion &amp; Replay Platform <span class="chip">FLAGSHIP</span></h3>
+                  <p class="card-ic">GitHub</p>
+                </div>
+              </div>
+              <p>Event-driven backend that durably stores, indexes, caches and replays high-volume events with backpressure recovery.</p>
+              <ul class="card-hl">
+                <li>Kafka ingestion with dead-letter queue</li>
+                <li>Idempotent upserts to Cassandra + Elasticsearch indexing</li>
+                <li>Time-range historical replay through the pipeline</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">Java 21</span>
+                <span class="tag">Spring Boot</span>
+                <span class="tag">Kafka</span>
+                <span class="tag">Cassandra</span>
+                <span class="tag">Elasticsearch</span>
+                <span class="tag">Redis</span>
+              </div>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/naresh-sde/event-ingestion-replay-platform" target="_blank" rel="noopener">⌥ Code</a>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div>
+              <div class="card-top">
+                <div>
+                  <h3>Distributed Job Scheduler <span class="chip">SYSTEMS</span></h3>
+                  <p class="card-ic">GitHub</p>
+                </div>
+              </div>
+              <p>Fault-tolerant scheduler that runs recurring and one-off jobs across replicas with leader election and retries.</p>
+              <ul class="card-hl">
+                <li>Redis SET NX leader election across nodes</li>
+                <li>Retries with full execution history</li>
+                <li>Cron-based next-run computation</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">Java 21</span>
+                <span class="tag">Spring Boot</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">Redis</span>
+                <span class="tag">MapStruct</span>
+              </div>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/naresh-sde/distributed-job-scheduler" target="_blank" rel="noopener">⌥ Code</a>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div>
+              <div class="card-top">
+                <div>
+                  <h3>API Rate Limiting &amp; Usage Metering <span class="chip">SYSTEMS</span></h3>
+                  <p class="card-ic">GitHub</p>
+                </div>
+              </div>
+              <p>Distributed per-API-key throttling and usage metering that stays correct across replicas.</p>
+              <ul class="card-hl">
+                <li>Atomic Redis Lua fixed-window limiter</li>
+                <li>429 responses with X-RateLimit-* and Retry-After</li>
+                <li>Per-key and per-plan usage reporting</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">Java 21</span>
+                <span class="tag">Spring Boot</span>
+                <span class="tag">Redis</span>
+                <span class="tag">Lua</span>
+                <span class="tag">Micrometer</span>
+              </div>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/naresh-sde/api-rate-limiting-platform" target="_blank" rel="noopener">⌥ Code</a>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div>
+              <div class="card-top">
+                <div>
+                  <h3>Feature Flag &amp; Remote Config Service <span class="chip">PLATFORM</span></h3>
+                  <p class="card-ic">GitHub</p>
+                </div>
+              </div>
+              <p>Central control plane for feature flags and remote configuration with targeting, rollouts and live propagation.</p>
+              <ul class="card-hl">
+                <li>Deterministic hash bucketing + user targeting</li>
+                <li>Redis-cached snapshots evicted on update</li>
+                <li>Server-Sent Events to push changes live</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">Java 21</span>
+                <span class="tag">Spring Boot</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">Redis</span>
+                <span class="tag">SSE</span>
+              </div>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/naresh-sde/feature-flag-config-service" target="_blank" rel="noopener">⌥ Code</a>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div>
+              <div class="card-top">
+                <div>
+                  <h3>OSS License &amp; Vulnerability Intelligence <span class="chip">SECURITY</span></h3>
+                  <p class="card-ic">GitHub</p>
+                </div>
+              </div>
+              <p>Supply-chain risk platform that ingests CycloneDX SBOMs, enforces license policy and matches known CVEs.</p>
+              <ul class="card-hl">
+                <li>Configurable license policy engine (allow/warn/block)</li>
+                <li>CVE matching against a vulnerability catalog</li>
+                <li>Aggregated per-scan risk report</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">Java 21</span>
+                <span class="tag">Spring Boot</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">CycloneDX</span>
+                <span class="tag">MapStruct</span>
+              </div>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/naresh-sde/oss-compliance-platform" target="_blank" rel="noopener">⌥ Code</a>
+            </div>
+          </article>
+          <article class="card card-product reveal">
+            <div>
+              <div class="card-top">
+                <div>
                   <h3>E-Commerce Microservices Platform <span class="chip">PRODUCT</span></h3>
                   <p class="card-ic">GitHub</p>
                 </div>
